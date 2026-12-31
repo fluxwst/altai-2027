@@ -294,7 +294,7 @@ h1 {
 .circle {width:52px;height:52px;flex:none}
 
 /* Editorial sections */
-.wrap {width:min(84%,1440px);margin:auto;padding:clamp(92px,9.7vw,180px) 0}
+.wrap {width:min(84%,1440px);margin:auto;padding:clamp(82px,7.5vw,144px) 0}
 .split,.columns {display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:min(8vw,160px)}
 .wrap p {font-size:clamp(16px,1.22vw,21px);line-height:1.75;color:#404c43;margin-top:18px;letter-spacing:-.012em;text-wrap:pretty}
 .line,.back {gap:24px;font-weight:650;font-size:15px;letter-spacing:-.01em;padding:12px 0}
@@ -304,7 +304,7 @@ h1 {
   background:#d1d4c5;aspect-ratio:4/5;
 }
 .photo img {display:block;width:100%;height:100%;position:absolute;inset:0;object-fit:cover;transition:scale 1s var(--ease)}
-#route {border-top:1px solid var(--edge)}
+#about {padding-bottom:0}
 .route {grid-template-columns:1.22fr 1fr;gap:min(6vw,110px);align-items:start;margin-top:clamp(44px,4.5vw,80px)}
 .place {position:sticky;top:5svh;max-height:90svh}
 #days,.questions {border-bottom:1px solid var(--edge)}
@@ -327,7 +327,7 @@ h1 {
 .panel p {margin:0 0 28px;font-size:clamp(16px,1.13vw,20px);max-width:62ch}
 .panel .photo {display:none}
 .trigger[aria-expanded="true"]+.panel {grid-template-rows:1fr;opacity:1;transition:grid-template-rows var(--switch) var(--ease),opacity .36s .07s ease}
-#practice {background:#e9ece1}
+#practice {background:linear-gradient(var(--paper),#e9ece1 26%,#e9ece1 72%,var(--paper))}
 .columns {grid-template-columns:repeat(3,1fr);align-items:start;gap:min(3vw,54px);margin-top:54px}
 article:nth-child(2) {margin-top:clamp(40px,5vw,100px)}
 article .photo {aspect-ratio:1.15;margin-bottom:30px}
@@ -466,7 +466,7 @@ footer {padding:36px var(--pad)}
   .water:last-child {animation-delay:.64s}
   .rays {transform-origin:66px 76px;animation:rays .77s var(--settle) .55s backwards}
   .drift {inset:-1%;width:102%;height:102%;transition:transform 760ms var(--ease)}
-  .await {opacity:0;translate:0 22px}
+  .await {opacity:0;translate:0 13px}
   .reveal {transition:opacity var(--enter) var(--ease) var(--delay,0ms),translate var(--enter) var(--settle) var(--delay,0ms)}
   .reveal:focus-within {opacity:1;translate:none;transition:none}
   @supports (animation-timeline:view()) {
@@ -489,20 +489,37 @@ footer {padding:36px var(--pad)}
 .feature h2 {margin-bottom:24px}
 .notes h3:not(:first-child) {border-top:1px solid var(--edge);padding-top:30px;margin-top:30px}
 .feature h3 {margin-top:0}
-#guide {background:#24372f;color:var(--paper)}
+#guide {background:linear-gradient(var(--paper),#e4e9dd 34%,#e4e9dd 66%,var(--paper))}
 #guide .wrap {padding-block:clamp(65px,7vw,125px)}
-#guide .label {color:var(--gold)}
-#guide p {color:#f1f2e9}
+#guide .label {color:var(--leaf)}
+
 #guide .feature {align-items:center}
-#price {border-bottom:1px solid var(--edge)}
+#price {padding-bottom:0}
 #price h2 {font-variant-numeric:lining-nums}
 #price .cta {margin-top:26px}
 @media(max-width:740px){.feature h2{margin-bottom:18px}.feature .label{letter-spacing:.1em}}
-#route .journey {max-width:69ch}
+
 .reflection {border-top:1px solid var(--edge);padding:22px 0 28px}
 .reflection h3 {font-size:clamp(30px,2.35vw,44px);margin:0 0 12px;line-height:1.08}
 .panel .reflection p {margin:0}
 .panel .reflection .inquiry {margin-top:18px;border-left:2px solid #b89855;padding-left:18px;font:italic 550 clamp(24px,1.85vw,34px)/1.18 var(--serif);color:var(--leaf);text-wrap:pretty}
+
+.journey {display:grid;grid-template-columns:1fr 1fr;gap:min(6vw,110px)}
+.journey p {margin:0}
+.journey strong {font-weight:700;color:var(--ink)}
+#practice .wrap,#after {padding-bottom:clamp(44px,4vw,75px)}
+#after,#price {padding-top:clamp(44px,4vw,75px)}
+#guide .wrap {padding-block:clamp(94px,10vw,180px)}
+#faq {padding-bottom:clamp(86px,9vw,155px)}
+#join {background:var(--paper);padding-top:clamp(158px,16vw,280px)}
+#join .landscape {mask-image:linear-gradient(transparent,black 25%)}
+#join .landscape:after {background:linear-gradient(#162b3075,#0e221fb0 70%,#162b24)}
+footer {background:#162b24;color:var(--paper)}
+@media(max-width:740px){
+  .journey {grid-template-columns:1fr;gap:16px}
+  #practice .wrap,#after {padding-bottom:32px}
+  #after,#price {padding-top:32px}
+}
 </style>
   
 </head>
@@ -562,7 +579,10 @@ footer {padding:36px var(--pad)}
   <section id="route" class="wrap">
     <div class="label">20–27 июля 2027</div>
     <h2>Программа <em>по дням</em></h2>
-    <p class="journey">Для Андрея Алтай — место силы. Здесь медитация продолжается и после занятия. У бурной Чуи и у тихого озера по-разному ощущается энергия воды. На подъёме к леднику особенно ясно слышно собственное дыхание. У каждого дня есть вопрос, с которым можно пройти этот отрезок пути.</p>
+    <div class="journey">
+      <p>Для Андрея Алтай — место силы. Здесь медитация продолжается и после занятия. На Чуе вода с грохотом разбивается о скалы, а на Гейзерном озере о движении подводных ключей говорят лишь тонкие узоры голубой глины. У каждой остановки свой ритм и свой вопрос.</p>
+      <p><strong>Специальная подготовка для экскурсий не нужна.</strong> На сложных участках поедем на транспорте повышенной проходимости. Так попадём в отдалённые уголки Алтая, куда на обычной машине трудно добраться. Дальше пойдём пешком, выбирая темп по силам группы.</p>
+    </div>
     <div class="split route">
       <div id="days"></div>
       <div class="photo place"><img loading="lazy" data-key="0" alt="Горная долина Алтая"></div>
@@ -617,7 +637,8 @@ footer {padding:36px var(--pad)}
     <h2>Частые<br> <em>вопросы</em></h2>
     <div class="questions">
       <details><summary>Где встречаемся?</summary><p>20 июля встречаем группу в аэропорту и едем в Чемал. Точное место и время встречи лучше уточнить у Андрея до покупки билетов.</p></details>
-      <details><summary>Какая будет физическая нагрузка?</summary><p>К Мажойским каскадам пройдём около 4 км по горной тропе. Ещё 4 км пешком запланированы на Алтайском Марсе. Путь к Малому или Большому Актру выберем с учётом подготовки группы.</p></details>
+      <details><summary>Нужна ли специальная подготовка?</summary><p>Альпинистский опыт не требуется. Важно быть готовыми к прогулкам по пересечённой местности и подъёмам. К Мажойским каскадам пройдём около 4 км по горной тропе. Ещё 4 км пешком запланированы на Алтайском Марсе. Путь к Малому или Большому Актру выберем с учётом подготовки группы.</p></details>
+      <details><summary>Как доберёмся до ледников Актру?</summary><p>До альплагеря в долине Актру нас доставит транспорт повышенной проходимости. Он позволяет пройти по бездорожью ту часть маршрута, которая труднодоступна для обычных легковых машин. От лагеря к леднику идём пешком.</p></details>
       <details><summary>Как проходит день с занятиями?</summary><p>21, 23 и 25 июля с 9 до 10 утра завтракаем. С 11 до 15 часов занимаемся с Андреем, затем выходим на маршрут.</p></details>
       <details><summary>Как забронировать место?</summary><p>Уточнить наличие мест, действующий тариф и порядок оплаты можно у Андрея в <a href="https://t.me/+gu9T7ZOtmzYwZmVi" target="_blank" rel="noopener">закрытой группе Telegram</a>.</p></details>
     </div>
@@ -737,37 +758,37 @@ matchMedia('(max-width:980px)').addEventListener('change', () => toggle(false));
 
 const days = [
   [0, 'Чемал и остров Патмос',
-    'Из аэропорта едем в Чемал. По подвесному мосту над Катунью пройдём к храму на Патмосе. По Козьей тропе выйдем к слиянию Чемала и Катуни. Со смотровой площадки увидим старую ГЭС и Ворота Сартакпая.',
+    'Из аэропорта едем в Чемал. К деревянному храму на острове Патмос ведёт единственный путь — подвесной мост в 15 метрах над Катунью. По Козьей тропе выйдем к слиянию Чемала и Катуни. Со смотровой площадки увидим старую ГЭС и Ворота Сартакпая.',
     'Перейти порог',
     'Мост едва заметно качается под ногами. Здесь особенно ясно чувствуешь, как тело ищет опору. На острове, в тишине у храма, можно прислушаться к тому, что привело сюда. А на тропе вдоль Катуни дать этому намерению оформиться в один вопрос.',
     'Какой вопрос я хочу задать себе на Алтае?'],
   [2, 'Камышлинский водопад',
-    'С 11 до 15 часов знакомимся с медитацией и исследуем семейные сценарии. После занятия идём к водопаду и форелевому озеру. Попробуем поймать форель и приготовить улов на костре.',
+    'С 11 до 15 часов знакомимся с медитацией и исследуем семейные сценарии. После занятия подойдём по деревянным настилам к Камышлинскому водопаду. С высоты 12 метров вода падает на камни и рассыпается облаком брызг. Дальше — форелевое озеро. Попробуем поймать форель и приготовить улов на костре.',
     'Услышать свой голос',
     'У водопада шум воды заполняет всё пространство. На озере внимание собирается в одной точке — в едва заметном движении поплавка. Так можно продолжить утреннюю медитацию «Кто я на самом деле?» и различить среди множества семейных «надо» собственное тихое «хочу».',
     'Какое моё желание я давно откладываю ради чужих ожиданий?'],
   [7, 'Чуйский тракт',
-    'После утренней медитации выезжаем в Акташ. В пути — Семинский перевал, серпантин Чике-Тамана, слияние Чуи и Катуни, Катунские террасы и петроглифы Калбак-Таш.',
+    'После утренней медитации выезжаем в Акташ. Пересечём Семинский перевал на высоте 1 717 метров и спустимся по серпантину Чике-Тамана. Увидим слияние Чуи и Катуни, гигантские ступени Катунских террас и высеченные в скалах фигуры оленей и всадников в урочище Калбак-Таш.',
     'Связь с родом и свобода выбора',
     'С перевала видно, как повороты складываются в одну дорогу. У слияния рек два потока ещё долго сохраняют свой цвет. В этих образах можно узнать и собственную связь с семьёй. Древние рисунки Калбак-Таша и ступени террас напоминают, сколько следов прошлого остаётся в настоящем.',
     'Что из истории моей семьи даёт мне силу, а что я хочу делать по-своему?'],
   [8, 'Каскады и Гейзерное озеро',
-    'С 11 до 15 часов исследуем убеждения, которые отнимают силы. После медитации «Сбор энергии» пройдём около 4 км к Мажойским каскадам, затем отправимся на Гейзерное озеро.',
+    'С 11 до 15 часов исследуем убеждения, которые отнимают силы. После медитации «Сбор энергии» пройдём около 4 км к Мажойским каскадам. Здесь Чуя сжимается между скалами, и бирюзовая вода белеет от пены. Затем остановимся у Гейзерного озера, где родники непрерывно меняют рисунок дна.',
     'Два состояния энергии',
     'На порогах Чуи сила воды слышна издалека. На озере движение подводных ключей можно заметить только по меняющимся узорам на дне. Попробуем почувствовать эту разницу в себе. Как отзывается в теле мощь каскадов? Где ощущается тихая, собранная сила у озера?',
     'Как я узнаю, что у меня есть силы, даже когда я ничего не делаю?'],
   [10, 'Перевал Кату-Ярык',
-    'После медитации на свежем воздухе поедем по Улаганскому тракту. Остановимся у горных озёр и Пазырыкских курганов. С Кату-Ярыка увидим долину Чулышмана, а к водопаду Куркуре пройдём пешком.',
+    'После медитации на свежем воздухе поедем по Улаганскому тракту. Остановимся у горных озёр и Пазырыкских курганов. На Кату-Ярыке под ногами откроется глубокая долина Чулышмана. Сверху можно проследить каждый изгиб реки между отвесными скалами. К водопаду Куркуре пройдём пешком.',
     'Почувствовать себя частью целого',
     'Озёра отражают небо, курганы хранят память о людях, живших здесь тысячелетия назад. С высоты перевала взгляд охватывает всю долину. В этом просторе можно мысленно вернуться к своей тревоге и заметить, сколько места она теперь занимает. У Куркуре попробуем услышать внутреннюю тишину сквозь гул воды.',
     'Что меняется, когда я вижу за своей тревогой целую жизнь?'],
   [13, 'Алтайский Марс',
-    'С 11 до 15 часов проведём медитацию «Я — целый», составим личный план на месяц и соберёмся в заключительный круг занятия. Затем пройдём 4 км по цветным холмам Марса-1 и Марса-2.',
+    'С 11 до 15 часов проведём медитацию «Я — целый», составим личный план на месяц и завершим занятие в общем кругу. Затем пройдём 4 км от Марса-1 до Марса-2. По пути пологие цветные холмы сменятся крутыми склонами с резкими переходами цвета.',
     'Увидеть себя вне привычных ролей',
     'Красные, охристые и золотистые слои земли открываются здесь одновременно. Так и в утренней практике мы даём место разным частям себя. Среди непривычных пейзажей Марса можно на время отложить знакомые определения — профессию, положение в семье, представление о том, каким нужно быть.',
     'Какая часть меня давно ждёт внимания?'],
   [11, 'К ледникам Актру',
-    'На внедорожном транспорте доберёмся до альплагеря. Дальше пойдём вдоль ледниковых ручьёв к Малому или Большому Актру. Путь выберем с учётом подготовки группы. К вечеру вернёмся на базу.',
+    'По бездорожью долины Актру на внедорожном транспорте доберёмся до альплагеря. Дальше пойдём пешком вдоль ледниковых ручьёв. За каменными грядами покажется голубая стена льда. Маршрут к Малому или Большому Актру выберем с учётом подготовки группы. К вечеру вернёмся на базу.',
     'Довериться своему ритму',
     'Подъём становится практикой медитации в движении. Шаг, вдох, пауза. На тропе легко заметить момент, когда желание не отстать заглушает голос тела. У подножия ледника, где из толщи льда рождаются ручьи, можно остановиться и почувствовать, каково это — позволить себе идти в своём темпе.',
     'Где в обычной жизни я могу перестать себя подгонять?'],
@@ -880,8 +901,8 @@ if ('IntersectionObserver' in window && !reduced.matches) {
         reveal.unobserve(entry.target);
       }
     }
-  }, {rootMargin:'0px 0px -5% 0px'});
-  const targets = $$('.portrait,.story,#route>.label,#route h2,.route,#practice .wrap>.label,#practice h2,article,.feature>div,#faq h2,.questions,.invitation');
+  }, {rootMargin:'0px 0px 72px 0px'});
+  const targets = $$('.portrait,.story,#route>.label,#route h2,.journey>p,.route,#practice .wrap>.label,#practice h2,article,.feature>div,#faq h2,.questions,.invitation');
   for (const el of targets) {
     if (el.getBoundingClientRect().top < innerHeight) continue;
     if (!compact.matches && el.matches('.story,.questions,article:nth-child(2)')) el.style.setProperty('--delay','75ms');
