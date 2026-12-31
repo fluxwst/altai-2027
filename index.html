@@ -327,7 +327,6 @@ h1 {
 .panel p {margin:0 0 28px;font-size:clamp(16px,1.13vw,20px);max-width:62ch}
 .panel .photo {display:none}
 .trigger[aria-expanded="true"]+.panel {grid-template-rows:1fr;opacity:1;transition:grid-template-rows var(--switch) var(--ease),opacity .36s .07s ease}
-#practice {background:linear-gradient(var(--paper),#e9ece1 26%,#e9ece1 72%,var(--paper))}
 .columns {grid-template-columns:repeat(3,1fr);align-items:start;gap:min(3vw,54px);margin-top:54px}
 article:nth-child(2) {margin-top:clamp(40px,5vw,100px)}
 article .photo {aspect-ratio:1.15;margin-bottom:30px}
@@ -489,12 +488,8 @@ footer {padding:36px var(--pad)}
 .feature h2 {margin-bottom:24px}
 .notes h3:not(:first-child) {border-top:1px solid var(--edge);padding-top:30px;margin-top:30px}
 .feature h3 {margin-top:0}
-#guide {background:linear-gradient(var(--paper),#e4e9dd 34%,#e4e9dd 66%,var(--paper))}
-#guide .wrap {padding-block:clamp(65px,7vw,125px)}
-#guide .label {color:var(--leaf)}
 
 #guide .feature {align-items:center}
-#price {padding-bottom:0}
 #price h2 {font-variant-numeric:lining-nums}
 #price .cta {margin-top:26px}
 @media(max-width:740px){.feature h2{margin-bottom:18px}.feature .label{letter-spacing:.1em}}
@@ -507,19 +502,61 @@ footer {padding:36px var(--pad)}
 .journey {display:grid;grid-template-columns:1fr 1fr;gap:min(6vw,110px)}
 .journey p {margin:0}
 .journey strong {font-weight:700;color:var(--ink)}
-#practice .wrap,#after {padding-bottom:clamp(44px,4vw,75px)}
-#after,#price {padding-top:clamp(44px,4vw,75px)}
-#guide .wrap {padding-block:clamp(94px,10vw,180px)}
 #faq {padding-bottom:clamp(86px,9vw,155px)}
 #join {background:var(--paper);padding-top:clamp(158px,16vw,280px)}
-#join .landscape {mask-image:linear-gradient(transparent,black 25%)}
 #join .landscape:after {background:linear-gradient(#162b3075,#0e221fb0 70%,#162b24)}
 footer {background:#162b24;color:var(--paper)}
 @media(max-width:740px){
   .journey {grid-template-columns:1fr;gap:16px}
-  #practice .wrap,#after {padding-bottom:32px}
-  #after,#price {padding-top:32px}
 }
+
+/* Layered ridgelines link the landscapes to the editorial sections. */
+:root {--sage:#cedac9;--pine:#173a32;--sand:#f1e2ca;--ridge:clamp(58px,7vw,132px)}
+#about {padding-bottom:clamp(55px,6vw,116px)}
+#route,#faq {position:relative}
+.horizon {position:absolute;inset:0 0 auto;display:flex;align-items:center;gap:20px;color:#92713c;transform:translateY(-50%)}
+.horizon svg {width:52px;height:31px;stroke-width:1.6}
+.horizon:before,.horizon:after {content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,#bda47a)}
+.horizon:after {rotate:180deg}
+#practice,#guide {position:relative;isolation:isolate}
+#practice {--tone:var(--sage);background:linear-gradient(var(--sage),#e0e7d8 74%,var(--paper))}
+#practice .label {color:#415b42}
+#practice em {color:#3f5b44}
+#practice .wrap {padding-top:clamp(52px,5vw,100px);padding-bottom:clamp(45px,5vw,95px)}
+#after {padding-top:clamp(40px,4vw,75px);padding-bottom:calc(var(--ridge) + 74px)}
+#route {padding-bottom:calc(var(--ridge) + 64px)}
+.ridge {position:absolute;bottom:calc(100% - 1px);width:100%;height:var(--ridge);pointer-events:none;overflow:hidden}
+.ridge i {position:absolute;inset:0 -5% -25%;background:var(--tone)}
+.ridge i:first-child {opacity:.32;clip-path:polygon(0 35%,9% 24%,13% 29%,19% 14%,22% 19%,25% 13%,34% 40%,43% 48%,54% 33%,57% 35%,61% 27%,65% 31%,73% 11%,78% 20%,88% 7%,100% 31%,100% 100%,0 100%)}
+.ridge i:last-child {clip-path:polygon(0 54%,12% 44%,23% 58%,31% 45%,40% 39%,45% 29%,49% 36%,51% 33%,59% 51%,69% 58%,80% 40%,87% 39%,93% 24%,100% 38%,100% 100%,0 100%)}
+#guide {--tone:var(--pine);background:var(--pine);color:var(--paper)}
+#guide .ridge {scale:-1 1}
+#guide .wrap {padding-block:clamp(70px,8vw,150px)}
+#guide .label {color:var(--gold)}
+#guide p {color:#f8f6ea}
+.guide-view {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 55%;opacity:.27;mask-image:linear-gradient(transparent,#000 55%,#000);z-index:-1}
+.sand {background:linear-gradient(var(--sand),#f6ecdb 60%,var(--paper))}
+#price {padding-bottom:clamp(75px,7vw,125px)}
+#price .cta {background:var(--pine);color:var(--paper)}
+#price .cta:hover {background:#265347}
+#join {background:#172e29}
+#join:before {content:"";position:absolute;top:-1px;left:0;width:100%;height:var(--ridge);background:var(--paper);clip-path:polygon(0 0,100% 0,100% 30%,84% 51%,77% 45%,68% 65%,60% 55%,41% 79%,27% 42%,21% 49%,11% 26%,0 37%)}
+@keyframes farRange {from{transform:translate(-3%,16%)}to{transform:translate(2%,0)}}
+@keyframes nearRange {from{transform:translate(2%,8%)}to{transform:translate(-2%,0)}}
+@keyframes sunrise {from{opacity:.32;transform:translateY(8px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ @supports(animation-timeline:view()){
+  .ridge,.horizon {view-timeline-name:--crossing}
+  .ridge i:first-child {animation:farRange linear both}
+  .ridge i:last-child {animation:nearRange linear both}
+  .horizon svg {animation:sunrise linear both}
+  .ridge i:first-child,.ridge i:last-child,.horizon svg {animation-timeline:--crossing;animation-range:entry 0% cover 65%}
+ }
+}
+#guide:after {content:"";position:absolute;inset:auto 0 -1px;height:calc(var(--ridge) * .66);background:var(--sand);clip-path:polygon(0 28%,9% 50%,15% 48%,24% 70%,41% 49%,48% 60%,53% 54%,65% 67%,72% 49%,80% 40%,85% 45%,94% 22%,100% 30%,100% 100%,0 100%)}
+#guide .wrap {padding-bottom:calc(var(--ridge) + 45px)}
+#price {padding-top:clamp(50px,5.5vw,96px)}
+.ridge {bottom:calc(100% - 2px)}
 </style>
   
 </head>
@@ -577,6 +614,7 @@ footer {background:#162b24;color:var(--paper)}
     </div>
   </section>
   <section id="route" class="wrap">
+    <div class="horizon" aria-hidden="true"><svg viewBox="0 0 62 36"><path d="M2 31h58M12 35h38M16 31a15 15 0 0 1 30 0M31 2v8M10 10l6 6m36-6-6 6M4 21l7 2m47-2-7 2M20 6l3 6m19-6-3 6"/></svg></div>
     <div class="label">20–27 июля 2027</div>
     <h2>Программа <em>по дням</em></h2>
     <div class="journey">
@@ -589,6 +627,7 @@ footer {background:#162b24;color:var(--paper)}
     </div>
   </section>
   <section id="practice">
+    <div class="ridge" aria-hidden="true"><i></i><i></i></div>
     <div class="wrap">
       <div class="label">С Андреем · 11:00–15:00</div>
       <h2>Практики <em>ретрита</em></h2>
@@ -621,19 +660,21 @@ footer {background:#162b24;color:var(--paper)}
       <h3>Встречи дважды в неделю</h3><p>После ретрита участники присоединятся к клубу Андрея в Telegram. Там проходят совместные медитации, доступны записи практик и вебинаров.</p>
     </div>
   </section>
-  <section id="guide"><div class="wrap split feature">
+  <section id="guide">
+    <div class="ridge" aria-hidden="true"><i></i><i></i></div><img class="guide-view" loading="lazy" data-key="10" alt=""><div class="wrap split feature">
     <div><div class="label">Ведущий ретрита</div><h2>Андрей</h2>
     <p>Врач с 25-летним опытом. 13 лет работал в кардиохирургии, изучал остеопатию и биодинамику. Три года ведёт клубные медитации, проводит вебинары и очные семинары.</p></div>
     <div><h3>Время для личного разговора</h3><p>Все восемь дней Андрей рядом с группой. Вопрос, который возник утром на занятии, можно обсудить по дороге к водопаду или за обедом. Для тем, которыми не хочется делиться в кругу, можно договориться об индивидуальной встрече.</p></div>
   </div></section>
-  <section id="price" class="wrap split feature">
+  <div class="sand"><section id="price" class="wrap split feature">
     <div><div class="label">20–27 июля 2027 · до 15 человек</div>
     <h2>139&nbsp;000&nbsp;₽</h2><p>За человека при ранней оплате до марта.<br>После марта — до 149&nbsp;000&nbsp;₽.</p>
     <a class="cta" href="#join">Как записаться <svg class="down"><use href="#arrow"/></svg></a></div>
     <div class="notes"><h3>В стоимость входят</h3><p>Занятия и практики с Андреем, экскурсии по программе, проживание в двухместном номере и завтраки.</p>
     <h3>Оплачиваются отдельно</h3><p>Перелёт, трансфер, обеды, ужины и личные расходы. Одноместное размещение возможно за доплату.</p></div>
   </section>
-  <section id="faq" class="wrap split">
+  </div><section id="faq" class="wrap split">
+    <div class="horizon" aria-hidden="true"><svg viewBox="0 0 62 36"><path d="M2 31h58M12 35h38M16 31a15 15 0 0 1 30 0M31 2v8M10 10l6 6m36-6-6 6M4 21l7 2m47-2-7 2M20 6l3 6m19-6-3 6"/></svg></div>
     <h2>Частые<br> <em>вопросы</em></h2>
     <div class="questions">
       <details><summary>Где встречаемся?</summary><p>20 июля встречаем группу в аэропорту и едем в Чемал. Точное место и время встречи лучше уточнить у Андрея до покупки билетов.</p></details>
