@@ -4,8 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="theme-color" content="#25312c">
-  <title>Алтай · 20–27 июля 2027 — Вне шаблона</title>
-  <meta name="description" content="Ретрит с Андреем в Горном Алтае. Восемь дней от Чемала до ледников Актру, три занятия, медитации и пешие маршруты.">
+  <title>Ретрит «Вне шаблона» на Алтае · 20–27 июля 2027</title>
+  <meta name="description" content="Восемь дней с Андреем в горах Алтая. Медитации, три занятия по четыре часа и путешествие от Чемала до ледников Актру. До 15 участников. Программа и стоимость поездки.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23123636'/%3E%3Cg fill='none' stroke='%23ffdb8c' stroke-width='3'%3E%3Ccircle cx='37' cy='21' r='7'/%3E%3Cpath d='M6 48 23 23l19 25M32 35l10-10 16 23H6'/%3E%3C/g%3E%3C/svg%3E">
   <style>/*Copyright 2015 the Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
@@ -389,7 +390,11 @@ footer {padding:36px var(--pad)}
   .place {aspect-ratio:2/3}
 }
 @media(max-width:740px) {
-  header {height:80px}
+  :root {
+    --group-space:clamp(44px,12vw,64px);
+    --copy-space:clamp(20px,5.6vw,26px);
+  }
+  header {height:clamp(80px,22vw,96px)}
   .brand {font-size:clamp(20px,5.6vw,27px);gap:7px}
   .outline {padding:12px 13px;gap:7px;font-size:13px}
   .outline svg {width:16px;height:16px}
@@ -399,35 +404,37 @@ footer {padding:36px var(--pad)}
   .intro {padding:52px 0 62px}
   .label {font-size:11px;gap:12px;letter-spacing:.145em}
   .label:before {width:27px}
-  h1 {font-size:clamp(100px,30.7vw,183px);margin-block:.13em .21em}
-  .intro p {font-size:clamp(16px,4vw,19px);max-width:27em;line-height:1.55;text-wrap:pretty}
-  .cta {padding:17px 23px;gap:22px;font-size:15px;margin-top:28px}
+  h1 {font-size:clamp(100px,30.7vw,183px);margin-block:.18em .25em}
+  .intro p {font-size:clamp(16px,4vw,19px);max-width:27em;line-height:1.68;text-wrap:pretty}
+  .cta {padding:17px 23px;gap:22px;font-size:15px;margin-top:34px}
   .bottom {gap:10px;padding-bottom:max(28px,env(safe-area-inset-bottom))}
   .count {display:none}
   .location {margin-right:auto;text-align:left;font-size:14px;gap:6px}
   .circle {width:46px;height:46px}
-  .split,.columns,#faq {grid-template-columns:1fr;gap:38px}
+  .split,.columns,#faq {grid-template-columns:1fr;gap:var(--group-space)}
   .portrait {order:2;aspect-ratio:1.08}
-  .wrap {padding:68px 0}
-  h2 {font-size:clamp(46px,12vw,72px);margin:18px 0 24px}
-  h3 {font-size:clamp(34px,8.8vw,46px);margin-top:10px}
-  .wrap p {font-size:16px;line-height:1.65;margin-top:13px}
-  .line {margin-top:12px}
-  .route,.columns {margin-top:34px}
+  .wrap {width:min(87%,560px);padding:var(--section-space) 0}
+  h2 {font-size:clamp(46px,12vw,72px);margin:22px 0 30px;line-height:1.06}
+  h3 {font-size:clamp(34px,8.8vw,46px);margin-top:15px;line-height:1.1}
+  .wrap p {font-size:clamp(16px,4.24vw,18px);line-height:1.76;margin-top:var(--copy-space);letter-spacing:-.006em}
+  .line {margin-top:20px;gap:14px;line-height:1.5}
+  .route,.columns {margin-top:var(--group-space)}
   .place {display:none}
-  .panel .photo {display:block;aspect-ratio:1.55;margin:0 0 18px}
-  .panel p {margin:0 0 24px}
-  .trigger {gap:13px;padding:20px 0;font-size:17px}
-  .trigger small {font-size:10px;letter-spacing:.08em}
-  .columns {gap:44px}
-  article .photo {aspect-ratio:1.45;margin-bottom:22px}
+  .panel .photo {display:block;aspect-ratio:1.55;margin:0 0 26px}
+  .panel p {margin:0 0 32px}
+  .trigger {gap:20px;padding:24px 0;font-size:clamp(17px,4.6vw,20px);line-height:1.48;text-wrap:pretty}
+  .trigger small {font-size:11px;letter-spacing:.13em}
+  #days .trigger {display:grid;grid-template-columns:1fr auto;gap:7px 16px}
+  #days .sign {grid-column:2;grid-row:1/3}
+  .columns {gap:clamp(60px,16vw,84px)}
+  article .photo {aspect-ratio:1.45;margin-bottom:30px}
   article:nth-child(2) {margin-top:0}
   #faq h2 br {display:none}
   #join {padding:105px 6%}
   #join h2 {font-size:clamp(52px,13vw,76px)}
-  #join p {font-size:17px}
+  #join p {font-size:17px;line-height:1.72}
   #join .label:before,#join .label:after {width:24px}
-  footer {padding-block:24px}
+  footer {padding-block:32px}
 }
 @media(max-width:480px) {
   .intro br {display:none}
@@ -437,8 +444,8 @@ footer {padding:36px var(--pad)}
   .brand {font-size:19px}
   .outline svg {display:none}
   .outline {padding:12px 10px;font-size:12px}
-  .trigger {font-size:16px;gap:10px}
-  .trigger small {letter-spacing:.03em}
+  .trigger {gap:14px}
+  .line {font-size:14px;gap:10px}
   .location {font-size:13px}
   .label {letter-spacing:.11em}
   h1 {font-size:30vw}
@@ -492,7 +499,7 @@ footer {padding:36px var(--pad)}
 #guide .feature {align-items:center}
 #price h2 {font-variant-numeric:lining-nums}
 #price .cta {margin-top:26px}
-@media(max-width:740px){.feature h2{margin-bottom:18px}.feature .label{letter-spacing:.1em}}
+@media(max-width:740px){.feature h2{margin-bottom:28px}.feature .label{letter-spacing:.1em}}
 
 .reflection {border-top:1px solid var(--edge);padding:22px 0 28px}
 .reflection h3 {font-size:clamp(30px,2.35vw,44px);margin:0 0 12px;line-height:1.08}
@@ -507,7 +514,7 @@ footer {padding:36px var(--pad)}
 #join .landscape:after {background:linear-gradient(#162b3075,#0e221fb0 70%,#162b24)}
 footer {background:#162b24;color:var(--paper)}
 @media(max-width:740px){
-  .journey {grid-template-columns:1fr;gap:16px}
+  .journey {grid-template-columns:1fr;gap:var(--copy-space)}
 }
 
 /* Layered ridgelines link the landscapes to the editorial sections. */
@@ -557,6 +564,184 @@ footer {background:#162b24;color:var(--paper)}
 #guide .wrap {padding-bottom:calc(var(--ridge) + 45px)}
 #price {padding-top:clamp(50px,5.5vw,96px)}
 .ridge {bottom:calc(100% - 2px)}
+
+/* Single-column spacing around the illustrated section boundaries. */
+@media(max-width:740px) {
+  #about {padding-bottom:calc(var(--section-space) - 16px)}
+  #route,#after {padding-bottom:calc(var(--ridge) + var(--section-space) - 12px)}
+  #practice .wrap {padding-block:calc(var(--section-space) - 22px) 0}
+  #after {padding-top:calc(var(--section-space) + 22px)}
+  #guide .wrap {padding-block:calc(var(--section-space) - 12px) calc(var(--ridge) + 56px)}
+  #price {padding-block:calc(var(--section-space) - 22px) var(--section-space)}
+  #price .cta {margin-top:32px}
+  #faq {padding-bottom:var(--section-space)}
+  #join h2 {margin-block:30px}
+  .notes h3:not(:first-child) {margin-top:36px;padding-top:36px}
+  .reflection {padding:30px 0 38px}
+  .reflection h3 {line-height:1.14;margin-bottom:18px}
+  .panel .reflection .inquiry {margin-top:26px;line-height:1.32}
+}
+
+/* Full-width scenes keep their text aligned to the editorial grid. */
+:root {--gutter:max(8%, (100% - 1440px)/2);--section-space:clamp(98px,9vw,162px)}
+@media(max-width:980px) { :root {--gutter:6%} }
+@media(max-width:740px) { :root {--gutter:max(6.5%, (100% - 560px)/2);--section-space:clamp(80px,23vw,110px)} }
+.hero {background:#123a3a}
+.hero .landscape {mask-image:linear-gradient(#000 calc(100% - 122px),transparent)}
+#about,#route,#after,#faq {
+  position:relative;isolation:isolate;width:100%;
+  padding-inline:var(--gutter);
+}
+#about::before,#route::before,#after::before,#faq::before {
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:var(--view) center / cover no-repeat;
+}
+#about,#faq {
+  color:var(--paper);--leaf:#ffdb8c;--edge:#fff6dc52;
+  --ink:var(--paper);
+}
+#about p,#faq p {color:#faf8ef}
+#about em,#faq em {color:#f3e5c4}
+#about .line {border-color:#ffdb8c85}
+#about .line svg,#faq .sign {color:var(--gold)}
+#about :focus-visible,#faq :focus-visible {outline-color:var(--gold)}
+#about {
+  --view:var(--scene-8);background:#123a3a;
+  padding-bottom:calc(var(--section-space) + 22px);
+}
+#about::before {
+  bottom:16%;opacity:.245;background-position:46% center;
+  mask-image:linear-gradient(transparent,#000 34%,#000 73%,transparent);
+}
+#about::after,#faq::after {
+  content:"";position:absolute;inset:auto 0 -1px;height:var(--ridge);
+  pointer-events:none;background:var(--paper);
+  clip-path:polygon(0 42%,13% 64%,22% 52%,34% 72%,48% 55%,56% 61%,73% 30%,86% 49%,94% 33%,100% 44%,100% 100%,0 100%);
+}
+#route {--view:var(--scene-1)}
+#route::before {
+  height:clamp(540px,150vw,800px);opacity:.2;
+  mask-image:linear-gradient(transparent,#000 32%,#000 62%,transparent);
+}
+#route .horizon,#faq .horizon {inset-inline:var(--gutter)}
+#route .horizon {top:20px}
+#route .label,#route em {color:#43563c}
+#route .journey p {color:#2c3b30}
+#after {
+  --view:var(--scene-13);
+  background:linear-gradient(var(--paper),#f6ead9 40%,#ebd3b8);
+}
+#after::before {
+  top:18%;opacity:.23;background-position:42% center;
+  mask-image:linear-gradient(transparent,#000 56%,#000);
+}
+#after .label,#after em {color:#754827}
+#after p {color:#392e25}
+#after .notes h3 {color:#432e1f}
+#after .notes h3:not(:first-child) {border-color:#704c324a}
+#faq {
+  --view:var(--scene-0);background:#19364a;
+  padding-top:calc(var(--section-space) + 38px);
+  padding-bottom:calc(var(--section-space) + 16px);
+}
+#faq::before {
+  background-position:50% 50%;opacity:.28;
+  mask-image:linear-gradient(transparent,#000 45%,#000 80%,transparent);
+}
+#faq::after {top:-1px;bottom:auto;transform:scaleY(-1)}
+#faq .horizon {top:calc(var(--section-space) - 16px);color:var(--gold)}
+#faq a {color:var(--gold)}
+#join::before {background:#19364a;z-index:1;pointer-events:none}
+@media(min-width:741px) {
+  .hero .landscape {mask-image:linear-gradient(#000 73%,#000b 91%,transparent)}
+  #about {padding-bottom:calc(var(--ridge) + 52px)}
+  #about::before {
+    bottom:0;opacity:.34;background-position:center 55%;
+    mask-image:linear-gradient(transparent,#000 38%,#000 85%);
+  }
+  #about {background:#103636}
+  .hero {background:#103636}
+  #about .story {position:relative}
+  #about::before {
+    background-image:linear-gradient(90deg,transparent 25%,#103636a6 62%,#10363666),var(--view);
+  }
+  #about .portrait {aspect-ratio:4/5;max-height:810px}
+  #about .line {margin-top:24px}
+  #route {padding-top:calc(var(--section-space) + 16px)}
+  #route::before {height:clamp(580px,47vw,950px);opacity:.19;background-position:center 56%}
+  #route .horizon {top:32px}
+  #route .journey {gap:min(7vw,125px)}
+  .trigger {line-height:1.45}
+  #days .trigger {scroll-margin-top:24px}
+  .place {top:7svh;max-height:86svh}
+  #after {padding-block:clamp(64px,6vw,124px) calc(var(--ridge) + 90px)}
+  #after::before {
+    top:0;opacity:.34;background-position:50% 46%;
+    background-image:linear-gradient(90deg,transparent 25%,#f6ead98a 60%),var(--view);
+    mask-image:linear-gradient(transparent,#000 76%);
+  }
+  #after>div:first-child,#guide .feature>div:first-child {max-width:48ch}
+  #guide .wrap {padding-block:clamp(90px,9vw,180px) calc(var(--ridge) + 72px)}
+  #price {padding-block:clamp(70px,6vw,110px) var(--section-space)}
+  #faq {padding-top:calc(var(--ridge) + var(--section-space));padding-bottom:var(--section-space)}
+  #faq .horizon {top:calc(var(--ridge) + 16px)}
+  #faq::before {
+    opacity:.52;background-position:center 54%;
+    background-image:linear-gradient(90deg,transparent,#19364a99 53%,#19364aaa),var(--view);
+    mask-image:linear-gradient(transparent 5%,#000 38%,#000 72%,transparent);
+  }
+  #faq h2 {margin-top:14px}
+  #faq .questions {min-width:0}
+  .wrap h3 {line-height:1.09}
+  .wrap p {line-height:1.76}
+}
+@media(min-width:741px) and (max-width:1100px) {
+  #about {grid-template-columns: .85fr 1.15fr}
+  #about .portrait {aspect-ratio:2/3}
+  .wrap h2 {font-size:clamp(42px,5.4vw,56px);line-height:1.04}
+  .wrap h3 {font-size:clamp(27px,3vw,34px)}
+  .columns {gap:3vw}
+  .columns h3 {font-size:clamp(25px,3.2vw,32px)}
+  #days .trigger {gap:12px}
+  #days small {letter-spacing:.07em}
+  .route {grid-template-columns:1.25fr 1fr;gap:4vw}
+  #faq {grid-template-columns:.7fr 1.3fr}
+}
+@media(min-width:981px) and (max-width:1160px) {
+  nav {gap:18px;font-size:13px}
+  .outline {gap:10px;padding-inline:16px}
+}
+@media(hover:hover) and (pointer:fine) {
+  #faq .trigger:hover {color:#ffe7b6}
+  #about .line:hover,#faq a:hover {color:var(--gold)}
+  #faq .trigger:hover .sign {color:var(--paper)}
+  .trigger .sign {transition:color var(--short)}
+}
+@media(prefers-reduced-motion:no-preference) {
+  .trigger[aria-expanded=true]+.panel .inquiry {animation:rise .52s var(--settle) .11s backwards}
+}
+@media(min-width:741px) and (max-width:930px) {
+  .columns {grid-template-columns:1fr;gap:54px}
+  .columns article {display:grid;grid-template-columns:38% 1fr;column-gap:5vw;align-items:start;margin:0}
+  .columns article .photo {grid-row:1/4;aspect-ratio:auto;height:100%;margin:0}
+  .columns article h3 {font-size:34px}
+  .columns article:nth-child(2) {grid-template-columns:1fr 38%}
+  .columns article:nth-child(2) .photo {grid-column:2}
+}
+.trigger {scroll-margin-top:18px}
+#about::after,#guide::after {bottom:-2px}
+#faq::after,#join::before {top:-2px}
+#faq::before {bottom:auto;height:min(100%,clamp(850px,66vw,1210px))}
+@media(max-width:740px) {
+  #faq::before {height:min(100%,1040px);mask-image:linear-gradient(transparent,#000 45%,#000 76%,transparent)}
+}
+@media(min-width:981px) {
+  header .brand {order:0}
+  header nav {order:1}
+}
+@media(prefers-reduced-motion:reduce) {
+  .await {opacity:1;translate:none}
+}
 </style>
   
 </head>
@@ -573,10 +758,10 @@ footer {background:#162b24;color:var(--paper)}
     </div></div></div></div>
     <header>
       <a class="brand" href="#top"><svg aria-hidden="true"><use href="#logo"/></svg>Вне шаблона</a>
-      <a class="outline" href="#price">Участвовать <svg class="up"><use href="#arrow"/></svg></a>
+      <a class="outline" href="#price">Стоимость <svg class="up"><use href="#arrow"/></svg></a>
       <button id="menu" aria-label="Меню" aria-expanded="false" aria-controls="nav"><span></span></button>
       <nav id="nav" aria-label="Разделы сайта">
-        <a href="#about">О ретрите</a><a href="#route">Программа</a><a href="#price">Стоимость</a><a href="#faq">Вопросы</a>
+        <a href="#about">О ретрите</a><a href="#route">Программа</a><a href="#guide">Ведущий</a><a href="#faq">Вопросы</a>
       </nav>
     </header>
     <div class="intro">
@@ -588,7 +773,7 @@ footer {background:#162b24;color:var(--paper)}
         <path class="water" pathLength="1" d="M94 88Q68 85 29 94"/>
         <path class="water" pathLength="1" d="M45 98l27-3"/>
       </svg></h1>
-      <p>Авторский ретрит с&nbsp;Андреем в&nbsp;горах Алтая.<br> Восемь дней в&nbsp;группе до&nbsp;15 человек.</p>
+      <p>Ретрит с Андреем для группы до&nbsp;15&nbsp;человек.<br> Медитации и горные тропы от&nbsp;Чемала до&nbsp;Актру.</p>
       <a class="cta" href="#route">Смотреть программу <svg class="down"><use href="#arrow"/></svg></a>
     </div>
     <div class="bottom">
@@ -606,11 +791,11 @@ footer {background:#162b24;color:var(--paper)}
     </div>
     <div class="story">
       <div class="label">О ретрите</div>
-      <h2>Три дня внутри.<br><em>Пять снаружи.</em></h2>
-      <p>В тишине легко сосредоточиться на дыхании. А как сохранить спокойствие, когда разговор с близкими снова идёт по знакомому сценарию?</p>
-      <p>На Алтае мы начнём с основ медитации. Три дня посвятим занятиям с Андреем, а в пути продолжим практику. На тропе, в дороге и за общим столом будем замечать, куда уходит внимание и когда привычный страх начинает влиять на наши решения.</p>
-      <p>Можно приехать с личным вопросом и обсудить его с Андреем наедине. Опыт медитации не нужен.</p>
-      <a class="line" href="#after">Что останется после ретрита <svg class="down"><use href="#arrow"/></svg></a>
+      <h2>Чего я хочу<br><em>на самом деле?</em></h2>
+      <p>Иногда проще согласиться с близкими, чем сказать, чего хочется на самом деле. А потом весь вечер мысленно продолжать разговор.</p>
+      <p>С такой историей можно приехать на ретрит. На трёх занятиях с Андреем будем разбираться, что стоит за привычным «да». Чего мы боимся, когда хотим отказать? Как понять, какое решение нам действительно подходит?</p>
+      <p>Между занятиями будем медитировать в движении. На подъёме к леднику попробуем заметить, когда пора передохнуть, даже если хочется не отставать от других. Так начинается практика, которую можно продолжать дома.</p>
+      <a class="line" href="#after">Как продолжить практику дома <svg class="down"><use href="#arrow"/></svg></a>
     </div>
   </section>
   <section id="route" class="wrap">
@@ -618,8 +803,8 @@ footer {background:#162b24;color:var(--paper)}
     <div class="label">20–27 июля 2027</div>
     <h2>Программа <em>по дням</em></h2>
     <div class="journey">
-      <p>Для Андрея Алтай — место силы. Здесь медитация продолжается и после занятия. На Чуе вода с грохотом разбивается о скалы, а на Гейзерном озере о движении подводных ключей говорят лишь тонкие узоры голубой глины. У каждой остановки свой ритм и свой вопрос.</p>
-      <p><strong>Специальная подготовка для экскурсий не нужна.</strong> На сложных участках поедем на транспорте повышенной проходимости. Так попадём в отдалённые уголки Алтая, куда на обычной машине трудно добраться. Дальше пойдём пешком, выбирая темп по силам группы.</p>
+      <p>Для Андрея Алтай — место силы. У слияния Чуи и Катуни мы задумаемся о связи с семьёй, а у Гейзерного озера прислушаемся к себе в тишине. В программе каждого дня есть вопрос, который можно взять с собой в дорогу.</p>
+      <p><strong>Для экскурсий специальная подготовка не нужна.</strong> По бездорожью до альплагеря Актру нас довезёт транспорт повышенной проходимости. На обычной машине сюда трудно добраться. Дальше идём пешком. Будут подъёмы, а на Марсе и у Мажойских каскадов пройдём примерно по 4 км.</p>
     </div>
     <div class="split route">
       <div id="days"></div>
@@ -629,68 +814,70 @@ footer {background:#162b24;color:var(--paper)}
   <section id="practice">
     <div class="ridge" aria-hidden="true"><i></i><i></i></div>
     <div class="wrap">
-      <div class="label">С Андреем · 11:00–15:00</div>
-      <h2>Практики <em>ретрита</em></h2>
+      <div class="label">Три занятия с Андреем · 11:00–15:00</div>
+      <h2>Что будем <em>практиковать</em></h2>
       <div class="columns">
         <article>
           <div class="photo"><img loading="lazy" data-key="1" alt="Луг на фоне гор"></div>
-          <div class="label">21 июля</div><h3>Духовный мир</h3>
-          <p>Почему в разных отношениях иногда повторяется один и тот же сюжет? Поговорим о семейных сценариях и духовном возрасте. В медитации «Кто я на самом деле?» попробуем отделить собственные желания от ожиданий близких.</p>
+          <div class="label">21 июля</div><h3>Семейные сценарии</h3>
+          <p>Какие семейные правила мы соблюдаем до сих пор? Поговорим о возрасте души и о том, почему в отношениях повторяются знакомые с детства сюжеты. В медитации «Кто я на самом деле?» попробуем отличить свои желания от ожиданий семьи.</p>
         </article>
         <article>
           <div class="photo"><img loading="lazy" data-key="3" alt="Поток воды среди камней"></div>
           <div class="label">23 июля</div><h3>Энергия и внимание</h3>
-          <p>«Мне всегда нужно быть сильным». Сколько сил уходит на такое правило? Найдём привычные установки и попробуем сформулировать их иначе. Поговорим о чакрах и освоим динамическую медитацию «Сбор энергии».</p>
+          <p>«Нужно со всем справляться самостоятельно». Посмотрим, сколько сил отнимает такое убеждение и как меняется самочувствие, если разрешить себе просить о помощи. Обсудим роль чакр и освоим медитацию в движении «Сбор энергии».</p>
         </article>
         <article>
           <div class="photo"><img loading="lazy" data-key="13" alt="Слои цветных пород Алтайского Марса"></div>
-          <div class="label">25 июля</div><h3>Контакт с телом</h3>
-          <p>В медитации «Я — целый» понаблюдаем, как мысли и эмоции отзываются в теле. Затем каждый выберет практики для дома и составит план на месяц с чек-листом на каждый день.</p>
+          <div class="label">25 июля</div><h3>Сигналы тела</h3>
+          <p>Сжатые челюсти, поднятые плечи, короткий вдох. В медитации «Я — целый» понаблюдаем, как тело откликается на разные мысли. Затем каждый выберет упражнения, которые захочет продолжить дома.</p>
         </article>
       </div>
     </div>
   </section>
   <section id="after" class="wrap split feature">
-    <div><div class="label">После поездки</div><h2>Из гор —<br><em>в обычную жизнь</em></h2>
-      <p>Первое утро дома. Снова сообщения, дела и звонки. С какой практики начать и как найти для неё время? Ещё на Алтае каждый составит свой план на первый месяц.</p>
+    <div><div class="label">После поездки</div><h2>Первый месяц<br><em>дома</em></h2>
+      <p>Ещё на Алтае вы составите личный план практики на месяц. В нём будет чек-лист на каждый день. Можно заранее решить, когда удобнее медитировать и какие упражнения легко впишутся в ваш распорядок.</p>
     </div>
     <div class="notes">
-      <h3>Практика в движении</h3><p>Будем учиться замечать свою реакцию в момент, когда она возникает. Например, во время непростого разговора поймать знакомую мысль, сделать паузу и выбрать, как ответить.</p>
-      <h3>Материалы для дома</h3><p>Останутся рабочая тетрадь, пособие с описаниями упражнений и аудиозаписи занятий. Любую медитацию можно будет повторить под голос Андрея.</p>
-      <h3>Встречи дважды в неделю</h3><p>После ретрита участники присоединятся к клубу Андрея в Telegram. Там проходят совместные медитации, доступны записи практик и вебинаров.</p>
+      <h3>Пауза перед ответом</h3><p>Если разговор снова пойдёт по знакомому кругу, попробуйте заметить напряжение в теле, сделать вдох и дать себе время на ответ. Это та же практика внимания, которую мы будем осваивать на тропе.</p>
+      <h3>Медитации в записи</h3><p>У вас останутся рабочая тетрадь, пособие с упражнениями и аудиозаписи занятий. Чтобы повторить практику, можно включить запись и снова следовать за голосом Андрея.</p>
+      <h3>Клуб Андрея в Telegram</h3><p>После поездки вы сможете присоединиться к клубу. Дважды в неделю Андрей проводит совместные медитации. В архиве клуба можно найти записи практик и вебинаров.</p>
     </div>
   </section>
   <section id="guide">
     <div class="ridge" aria-hidden="true"><i></i><i></i></div><img class="guide-view" loading="lazy" data-key="10" alt=""><div class="wrap split feature">
     <div><div class="label">Ведущий ретрита</div><h2>Андрей</h2>
-    <p>Врач с 25-летним опытом. 13 лет работал в кардиохирургии, изучал остеопатию и биодинамику. Три года ведёт клубные медитации, проводит вебинары и очные семинары.</p></div>
-    <div><h3>Время для личного разговора</h3><p>Все восемь дней Андрей рядом с группой. Вопрос, который возник утром на занятии, можно обсудить по дороге к водопаду или за обедом. Для тем, которыми не хочется делиться в кругу, можно договориться об индивидуальной встрече.</p></div>
+    <p>Андрей — врач с 25-летним стажем. Из них 13 лет он работал в кардиохирургии. Изучал остеопатию и биодинамику. Три года ведёт клуб медитации. Проводит вебинары и очные семинары.</p></div>
+    <div><h3>Личный разговор</h3><p>Андрей называет главную тему ретрита «бесстрашием». Для него это умение заметить, как страх влияет на выбор, и решить, как поступить. Все восемь дней Андрей рядом с группой. Обсудить свою ситуацию можно в пути или договориться о встрече наедине.</p></div>
   </div></section>
   <div class="sand"><section id="price" class="wrap split feature">
     <div><div class="label">20–27 июля 2027 · до 15 человек</div>
-    <h2>139&nbsp;000&nbsp;₽</h2><p>За человека при ранней оплате до марта.<br>После марта — до 149&nbsp;000&nbsp;₽.</p>
+    <h2>139&nbsp;000&nbsp;₽</h2><p>За человека при оплате до марта 2027 года.<br>После марта — до 149&nbsp;000&nbsp;₽. Стоимость на дату оплаты уточните у Андрея.</p>
     <a class="cta" href="#join">Как записаться <svg class="down"><use href="#arrow"/></svg></a></div>
-    <div class="notes"><h3>В стоимость входят</h3><p>Занятия и практики с Андреем, экскурсии по программе, проживание в двухместном номере и завтраки.</p>
-    <h3>Оплачиваются отдельно</h3><p>Перелёт, трансфер, обеды, ужины и личные расходы. Одноместное размещение возможно за доплату.</p></div>
+    <div class="notes"><h3>В стоимость включены</h3><p>Все занятия с Андреем, экскурсии по программе, проживание в двухместном номере и завтраки.</p>
+    <h3>Дополнительные расходы</h3><p>Отдельно оплачиваются перелёт, трансфер, обеды и ужины. Учтите также личные расходы и доплату, если хотите жить в одноместном номере.</p></div>
   </section>
   </div><section id="faq" class="wrap split">
     <div class="horizon" aria-hidden="true"><svg viewBox="0 0 62 36"><path d="M2 31h58M12 35h38M16 31a15 15 0 0 1 30 0M31 2v8M10 10l6 6m36-6-6 6M4 21l7 2m47-2-7 2M20 6l3 6m19-6-3 6"/></svg></div>
     <h2>Частые<br> <em>вопросы</em></h2>
     <div class="questions">
-      <details><summary>Где встречаемся?</summary><p>20 июля встречаем группу в аэропорту и едем в Чемал. Точное место и время встречи лучше уточнить у Андрея до покупки билетов.</p></details>
-      <details><summary>Нужна ли специальная подготовка?</summary><p>Альпинистский опыт не требуется. Важно быть готовыми к прогулкам по пересечённой местности и подъёмам. К Мажойским каскадам пройдём около 4 км по горной тропе. Ещё 4 км пешком запланированы на Алтайском Марсе. Путь к Малому или Большому Актру выберем с учётом подготовки группы.</p></details>
-      <details><summary>Как доберёмся до ледников Актру?</summary><p>До альплагеря в долине Актру нас доставит транспорт повышенной проходимости. Он позволяет пройти по бездорожью ту часть маршрута, которая труднодоступна для обычных легковых машин. От лагеря к леднику идём пешком.</p></details>
-      <details><summary>Как проходит день с занятиями?</summary><p>21, 23 и 25 июля с 9 до 10 утра завтракаем. С 11 до 15 часов занимаемся с Андреем, затем выходим на маршрут.</p></details>
-      <details><summary>Как забронировать место?</summary><p>Уточнить наличие мест, действующий тариф и порядок оплаты можно у Андрея в <a href="https://t.me/+gu9T7ZOtmzYwZmVi" target="_blank" rel="noopener">закрытой группе Telegram</a>.</p></details>
+      <details><summary>Можно приехать без опыта медитации?</summary><p>Да. Андрей начнёт с основ медитации. На занятии будем учиться замечать, когда отвлекаемся, и возвращать внимание к дыханию. На прогулках попробуем делать это в движении.</p></details>
+      <details><summary>Придётся ли говорить о личном в группе?</summary><p>Личный вопрос можно оставить для разговора с Андреем наедине. Договоритесь с ним о времени встречи во время ретрита.</p></details>
+      <details><summary>Сколько предстоит идти пешком?</summary><p>В день поездки к Мажойским каскадам пройдём около 4 км по горной тропе. На Алтайском Марсе пешая часть маршрута тоже займёт около 4 км. В долине Актру от альплагеря пойдём в гору. Выберем путь к Малому или Большому Актру с учётом подготовки группы.</p></details>
+      <details><summary>Как совмещаются занятия и экскурсии?</summary><p>21, 23 и 25 июля завтракаем с 9:00 до 10:00. С 11:00 до 15:00 занимаемся с Андреем. После занятия отправляемся на экскурсию. В остальные дни больше времени будет на дорогу и прогулки.</p></details>
+      <details><summary>Можно ли жить в отдельном номере?</summary><p>Да, за доплату. В базовую стоимость входит место в двухместном номере. Перед бронированием уточните у Андрея наличие одноместных номеров и размер доплаты.</p></details>
+      <details><summary>Где встречаемся и когда брать билеты?</summary><p>20 июля встречаемся в аэропорту и вместе едем в Чемал. До покупки билетов согласуйте с Андреем аэропорт, время встречи и обратный вылет 27 июля. Перелёт и трансфер оплачиваются отдельно.</p></details>
+      <details><summary>Как забронировать место?</summary><p>Перейдите в <a href="https://t.me/+gu9T7ZOtmzYwZmVi" target="_blank" rel="noopener">закрытую группу в Telegram</a> и напишите Андрею, что хотите поехать на Алтай. Уточните, есть ли свободные места, сколько будет стоить поездка с выбранным размещением и как внести оплату.</p></details>
     </div>
   </section>
   <section id="join">
     <div class="landscape"><img loading="lazy" data-key="11" alt=""></div>
     <div class="invitation">
       <div class="label">Алтай · 20–27 июля 2027</div>
-      <h2>Поедем <em>вместе?</em></h2>
-      <p>В закрытой группе можно узнать, остались ли места, и договориться с Андреем о бронировании.</p>
-      <a class="cta" href="https://t.me/+gu9T7ZOtmzYwZmVi" target="_blank" rel="noopener">Перейти в Telegram <svg class="up"><use href="#arrow"/></svg></a>
+      <h2>Поедем <em>на Алтай?</em></h2>
+      <p>Напишите Андрею в закрытой группе. Можно обсудить маршрут, узнать, есть ли места, и договориться о бронировании.</p>
+      <a class="cta" href="https://t.me/+gu9T7ZOtmzYwZmVi" target="_blank" rel="noopener">Открыть группу в Telegram <svg class="up"><use href="#arrow"/></svg></a>
     </div>
   </section>
 </main>
@@ -714,7 +901,7 @@ const pictures = new Map([
   [0, 'У подножия снежных вершин'], [1, 'Горные луга'], [2, 'Водопад'], [3, 'Горная река'],
   [8, 'Гейзерное озеро'], [9, 'На берегу Гейзерного озера'], [13, 'Алтайский Марс']
 ]);
-const album = [...pictures.keys()];
+const album = [5, 11, 10, 7];
 const url = id => embedded[id];
 const panorama = $('.slides');
 const hero = $('.hero');
@@ -734,12 +921,22 @@ async function display(surface, id, commit) {
   image.draggable = false;
   pending.set(surface, image);
   try { await image.decode(); }
-  catch { return; }
+  catch {
+    if (pending.get(surface) === image && surface === panorama) {
+      slideIndex = Number(hero.dataset.slide || 0);
+    }
+    return;
+  }
   if (pending.get(surface) !== image) return;
   const old = $('img:last-of-type', surface);
   if (old?.src === image.src) {
     commit();
     return;
+  }
+  // A fast reversal starts from the current image, never a stack of fading slides.
+  for (const layer of [...surface.children]) {
+    if (layer !== old) layer.remove();
+    else layer.getAnimations().forEach(animation => animation.finish());
   }
   surface.append(image);
   commit();
@@ -753,7 +950,7 @@ async function display(surface, id, commit) {
 
 let slideIndex = 0;
 function slide(step) {
-  slideIndex = (slideIndex + step + 4) % 4;
+  slideIndex = (slideIndex + step + album.length) % album.length;
   const index = slideIndex;
   const id = album[index];
   display(panorama, id, () => {
@@ -786,58 +983,85 @@ hero.addEventListener('pointerleave', () => {
   drift.style.transform = '';
 });
 
+const menuLayout = matchMedia('(max-width:980px)');
 const menu = $('#menu');
 const nav = $('#nav');
 function toggle(open) {
   menu.setAttribute('aria-expanded', open);
   nav.classList.toggle('open', open);
+  nav.inert = menuLayout.matches && !open;
 }
 menu.onclick = () => toggle(!nav.classList.contains('open'));
-document.addEventListener('click', e => { if (!menu.contains(e.target)) toggle(false); });
-document.addEventListener('focusin', e => { if (!e.target.closest('header')) toggle(false); });
-matchMedia('(max-width:980px)').addEventListener('change', () => toggle(false));
+document.addEventListener('click', e => { if (nav.classList.contains('open') && !menu.contains(e.target)) toggle(false); });
+document.addEventListener('focusin', e => { if (nav.classList.contains('open') && !nav.contains(e.target) && !menu.contains(e.target)) toggle(false); });
+menuLayout.addEventListener('change', () => toggle(false));
+toggle(false);
 
 const days = [
-  [0, 'Чемал и остров Патмос',
-    'Из аэропорта едем в Чемал. К деревянному храму на острове Патмос ведёт единственный путь — подвесной мост в 15 метрах над Катунью. По Козьей тропе выйдем к слиянию Чемала и Катуни. Со смотровой площадки увидим старую ГЭС и Ворота Сартакпая.',
-    'Перейти порог',
-    'Мост едва заметно качается под ногами. Здесь особенно ясно чувствуешь, как тело ищет опору. На острове, в тишине у храма, можно прислушаться к тому, что привело сюда. А на тропе вдоль Катуни дать этому намерению оформиться в один вопрос.',
-    'Какой вопрос я хочу задать себе на Алтае?'],
-  [2, 'Камышлинский водопад',
-    'С 11 до 15 часов знакомимся с медитацией и исследуем семейные сценарии. После занятия подойдём по деревянным настилам к Камышлинскому водопаду. С высоты 12 метров вода падает на камни и рассыпается облаком брызг. Дальше — форелевое озеро. Попробуем поймать форель и приготовить улов на костре.',
-    'Услышать свой голос',
-    'У водопада шум воды заполняет всё пространство. На озере внимание собирается в одной точке — в едва заметном движении поплавка. Так можно продолжить утреннюю медитацию «Кто я на самом деле?» и различить среди множества семейных «надо» собственное тихое «хочу».',
-    'Какое моё желание я давно откладываю ради чужих ожиданий?'],
-  [7, 'Чуйский тракт',
-    'После утренней медитации выезжаем в Акташ. Пересечём Семинский перевал на высоте 1 717 метров и спустимся по серпантину Чике-Тамана. Увидим слияние Чуи и Катуни, гигантские ступени Катунских террас и высеченные в скалах фигуры оленей и всадников в урочище Калбак-Таш.',
-    'Связь с родом и свобода выбора',
-    'С перевала видно, как повороты складываются в одну дорогу. У слияния рек два потока ещё долго сохраняют свой цвет. В этих образах можно узнать и собственную связь с семьёй. Древние рисунки Калбак-Таша и ступени террас напоминают, сколько следов прошлого остаётся в настоящем.',
-    'Что из истории моей семьи даёт мне силу, а что я хочу делать по-своему?'],
-  [8, 'Каскады и Гейзерное озеро',
-    'С 11 до 15 часов исследуем убеждения, которые отнимают силы. После медитации «Сбор энергии» пройдём около 4 км к Мажойским каскадам. Здесь Чуя сжимается между скалами, и бирюзовая вода белеет от пены. Затем остановимся у Гейзерного озера, где родники непрерывно меняют рисунок дна.',
-    'Два состояния энергии',
-    'На порогах Чуи сила воды слышна издалека. На озере движение подводных ключей можно заметить только по меняющимся узорам на дне. Попробуем почувствовать эту разницу в себе. Как отзывается в теле мощь каскадов? Где ощущается тихая, собранная сила у озера?',
-    'Как я узнаю, что у меня есть силы, даже когда я ничего не делаю?'],
-  [10, 'Перевал Кату-Ярык',
-    'После медитации на свежем воздухе поедем по Улаганскому тракту. Остановимся у горных озёр и Пазырыкских курганов. На Кату-Ярыке под ногами откроется глубокая долина Чулышмана. Сверху можно проследить каждый изгиб реки между отвесными скалами. К водопаду Куркуре пройдём пешком.',
-    'Почувствовать себя частью целого',
-    'Озёра отражают небо, курганы хранят память о людях, живших здесь тысячелетия назад. С высоты перевала взгляд охватывает всю долину. В этом просторе можно мысленно вернуться к своей тревоге и заметить, сколько места она теперь занимает. У Куркуре попробуем услышать внутреннюю тишину сквозь гул воды.',
-    'Что меняется, когда я вижу за своей тревогой целую жизнь?'],
-  [13, 'Алтайский Марс',
-    'С 11 до 15 часов проведём медитацию «Я — целый», составим личный план на месяц и завершим занятие в общем кругу. Затем пройдём 4 км от Марса-1 до Марса-2. По пути пологие цветные холмы сменятся крутыми склонами с резкими переходами цвета.',
-    'Увидеть себя вне привычных ролей',
-    'Красные, охристые и золотистые слои земли открываются здесь одновременно. Так и в утренней практике мы даём место разным частям себя. Среди непривычных пейзажей Марса можно на время отложить знакомые определения — профессию, положение в семье, представление о том, каким нужно быть.',
-    'Какая часть меня давно ждёт внимания?'],
-  [11, 'К ледникам Актру',
-    'По бездорожью долины Актру на внедорожном транспорте доберёмся до альплагеря. Дальше пойдём пешком вдоль ледниковых ручьёв. За каменными грядами покажется голубая стена льда. Маршрут к Малому или Большому Актру выберем с учётом подготовки группы. К вечеру вернёмся на базу.',
-    'Довериться своему ритму',
-    'Подъём становится практикой медитации в движении. Шаг, вдох, пауза. На тропе легко заметить момент, когда желание не отстать заглушает голос тела. У подножия ледника, где из толщи льда рождаются ручьи, можно остановиться и почувствовать, каково это — позволить себе идти в своём темпе.',
-    'Где в обычной жизни я могу перестать себя подгонять?'],
-  [1, 'Прощание с Алтаем',
-    'В последнее утро соберёмся в круг на медитацию. После завтрака останется время на сборы, фотографии и прощание с группой.',
-    'Взять тишину с собой',
-    'Вернёмся к вопросу, с которым переходили мост на Патмос. Возможно, ответ уже прозвучал. А может, сам вопрос теперь звучит иначе. Выберем одно ощущение, которое хочется запомнить, — опору под ногами, простор перевала или ровное дыхание на тропе. Вспомнить его можно уже по дороге домой.',
-    'В какой момент завтрашнего дня я сделаю паузу и вернусь к себе?']
+  [
+    0,
+    "Чемал и остров Патмос",
+    "Из аэропорта едем в Чемал. На остров Патмос к деревянному храму перейдём по подвесному мосту в 15 метрах над Катунью. Затем по Козьей тропе выйдем к слиянию Чемала и Катуни. С высоты увидим старую ГЭС и Ворота Сартакпая.",
+    "Первый шаг",
+    "На мосту под ногами покачиваются доски, внизу шумит Катунь. У храма на острове гораздо тише. Здесь можно вспомнить, о чём чаще всего думалось перед поездкой, и выбрать одну тему для работы с Андреем.",
+    "К какому разговору я мысленно возвращаюсь снова и снова?"
+  ],
+  [
+    2,
+    "Камышлинский водопад",
+    "С 11:00 до 15:00 знакомимся с медитацией и разбираем семейные сценарии. Затем по деревянным настилам подойдём к Камышлинскому водопаду. Вода падает с высоты 12 метров, и брызги долетают до тропы. На форелевом озере попробуем поймать рыбу и приготовить её на костре.",
+    "Услышать своё желание",
+    "У водопада трудно расслышать даже собеседника рядом. На озере достаточно следить за поплавком, чтобы заметить малейшую рябь. В этой тишине вернёмся к утренней медитации «Кто я на самом деле?».",
+    "Чего бы мне хотелось, если бы не нужно было оправдывать ничьих ожиданий?"
+  ],
+  [
+    7,
+    "По Чуйскому тракту в Акташ",
+    "После утренней медитации отправимся в Акташ через Семинский перевал на высоте 1 717 метров и серпантин Чике-Тамана. По пути увидим Катунские террасы и слияние Чуи и Катуни. В урочище Калбак-Таш рассмотрим высеченные на камне фигуры оленей и всадников.",
+    "Связь с семьёй",
+    "У слияния рек хорошо видно, как долго каждый поток сохраняет свой цвет в общем русле. Здесь вспомним, в чём мы похожи на родителей и что особенно ценим в этой связи.",
+    "Что из семейных традиций я хочу сохранить, а что мне хочется изменить?"
+  ],
+  [
+    8,
+    "Каскады и Гейзерное озеро",
+    "С 11:00 до 15:00 разбираем убеждения, которые отнимают силы, и осваиваем медитацию «Сбор энергии». Затем пройдём около 4 км к Мажойским каскадам на Чуе. В конце дня остановимся у Гейзерного озера.",
+    "Два состояния силы",
+    "На порогах Чуя грохочет так, что её слышно задолго до выхода к воде. На озере о движении подводных ключей говорят только узоры голубой глины на дне. Сравним, как меняется дыхание у бурной реки и у тихой воды.",
+    "Как я чувствую свою силу в минуты покоя?"
+  ],
+  [
+    10,
+    "Перевал Кату-Ярык",
+    "После медитации под открытым небом поедем по Улаганскому тракту. Остановимся у горных озёр и Пазырыкских курганов. С перевала Кату-Ярык увидим долину Чулышмана и тонкую ленту реки между отвесными скалами. К водопаду Куркуре пойдём пешком.",
+    "Взгляд с перевала",
+    "Внизу, у реки, за поворотом скалы теряется дорога. Сверху видна вся долина. Попробуем так же издалека взглянуть на ситуацию, которая тревожила перед поездкой.",
+    "Чего я не замечаю, когда всё моё внимание занято одной заботой?"
+  ],
+  [
+    13,
+    "Алтайский Марс",
+    "С 11:00 до 15:00 проведём медитацию «Я — целый», составим план домашних практик на месяц и соберёмся в общий круг. После занятия отправимся на Алтайский Марс. Пройдём около 4 км по цветным холмам Марса-1 и Марса-2.",
+    "За пределами привычных ролей",
+    "На склонах Марса рядом видны слои красной, золотистой и охристой породы. Вспомним утреннюю практику и попробуем описать себя, ни разу не упомянув профессию и роль в семье.",
+    "Какой стороне моей жизни давно не хватает места?"
+  ],
+  [
+    11,
+    "К ледникам Актру",
+    "По бездорожью доберёмся до альплагеря в долине Актру. Дальше пойдём вдоль ледниковых ручьёв к голубой стене льда. В зависимости от подготовки группы выберем маршрут к Малому или Большому Актру. К вечеру вернёмся на базу.",
+    "Свой темп",
+    "На подъёме будем медитировать в движении. Попробуем прислушаться к дыханию, почувствовать, как стопа находит опору на камнях. Если захочется ускорить шаг, заметим, откуда взялось это желание.",
+    "Когда я спешу только потому, что кто-то идёт быстрее?"
+  ],
+  [
+    1,
+    "Утро перед отъездом",
+    "В последнее утро соберёмся на общую медитацию. После завтрака останется время на сборы, фотографии и прощание с группой.",
+    "Снова у моста",
+    "Мысленно вернёмся на мост через Катунь. Как теперь звучит вопрос, с которым мы начинали путешествие? Выберем одну практику для первого дня дома и подумаем, в какой момент она особенно пригодится.",
+    "Что я попробую сделать иначе в том самом разговоре?"
+  ]
 ];
 
 // The same disclosure controls the plus icon, visible content and tab order.
@@ -857,6 +1081,27 @@ function expand(button, open) {
   button.setAttribute('aria-expanded', open);
   button.nextElementSibling.inert = !open;
 }
+// If a long preceding panel folds, keep the newly selected heading reachable.
+let interaction = 0;
+for (const type of ['wheel','touchstart','pointerdown','keydown']) {
+  window.addEventListener(type, () => { interaction++; }, {passive:true});
+}
+function selectRow(container, button) {
+  const opening = button.getAttribute('aria-expanded') !== 'true';
+  const previous = $('.trigger[aria-expanded=true]', container);
+  const request = ++interaction;
+  if (opening && previous) expand(previous, false);
+  expand(button, opening);
+  if (opening && previous && (previous.compareDocumentPosition(button) & Node.DOCUMENT_POSITION_FOLLOWING)) {
+    const closing = previous.nextElementSibling.getAnimations();
+    Promise.allSettled(closing.map(a => a.finished)).then(() => {
+      if (request === interaction && button.getBoundingClientRect().top < 0) {
+        button.scrollIntoView({block:'start'});
+      }
+    });
+  }
+  return opening;
+}
 const list = $('#days');
 let selectedDay = 0;
 function showDay(i) {
@@ -871,34 +1116,19 @@ days.forEach(([id, title, copy, theme, reflection, question], i) => {
     '<p class="inquiry">' + question + '</p></div>';
   const {button} = disclosure(list, 'day-' + (i + 1), heading, content, i === 0);
   button.onclick = () => {
-    const open = button.getAttribute('aria-expanded') !== 'true';
-    const previous = $('.trigger[aria-expanded=true]', list);
-    if (open && previous) expand(previous, false);
-    expand(button, open);
-    if (!open) return;
+    if (!selectRow(list, button)) return;
     selectedDay = i;
     if (!compact.matches) showDay(i);
-    if (previous && previous.compareDocumentPosition(button) & Node.DOCUMENT_POSITION_FOLLOWING) {
-      const closing = previous.nextElementSibling.getAnimations();
-      Promise.allSettled(closing.map(a => a.finished)).then(() => {
-        if (button.getAttribute('aria-expanded') === 'true' && button.getBoundingClientRect().top < 0) {
-          button.scrollIntoView({block:'start'});
-        }
-      });
-    }
   };
 });
 compact.addEventListener('change', () => {
   if (!compact.matches) showDay(selectedDay);
 });
 $$('.questions details').forEach((item, i) => {
-  const {button, panel} = disclosure(item.parentElement, 'answer-' + i,
+  const container = item.parentElement;
+  const {button} = disclosure(container, 'answer-' + i,
     $('summary', item).textContent, $('p', item).outerHTML);
-  button.onclick = () => {
-    const previous = $('.questions .trigger[aria-expanded="true"]');
-    if (previous && previous !== button) expand(previous, false);
-    expand(button, panel.inert);
-  };
+  button.onclick = () => selectRow(container, button);
   item.remove();
 });
 
@@ -908,7 +1138,7 @@ document.addEventListener('keydown', e => {
     toggle(false);
     menu.focus();
   }
-  if (!['ArrowRight', 'ArrowLeft'].includes(e.key)) return;
+  if (e.repeat || !['ArrowRight', 'ArrowLeft'].includes(e.key)) return;
   const step = e.key === 'ArrowRight' ? 1 : -1;
   if (hero.getBoundingClientRect().bottom > innerHeight * .5 && !nav.classList.contains('open')) slide(step);
   else return;
@@ -923,6 +1153,7 @@ function swipe(area, callback) {
     origin = e.touches.length === 1 && !e.target.closest('a,button,nav') &&
       touch.clientX > 25 && touch.clientX < innerWidth - 25 ? touch : null;
   }, {passive:true});
+  area.addEventListener('touchmove', e => { if (e.touches.length > 1) origin = null; }, {passive:true});
   area.addEventListener('touchcancel', () => { origin = null; });
   area.addEventListener('touchend', e => {
     if (!origin) return;
@@ -953,5 +1184,10 @@ if ('IntersectionObserver' in window && !reduced.matches) {
   }
 }
 
+
+const sceneStyles = document.createElement('style');
+
+sceneStyles.textContent = ':root{' + ["0", "1", "13", "8"].map(id=>'--scene-'+id+':url('+embedded[id]+');').join('')+'}';
+document.head.append(sceneStyles);
 </script>
 </body></html>
